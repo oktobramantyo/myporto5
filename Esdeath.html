@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esdeath - Akame ga Kill!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #0d0d0d;
+      color: #f1f1f1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: #1c1c1c;
+      border-radius: 15px;
+      overflow: hidden;
+      max-width: 800px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+      animation: fadeIn 1s ease-in-out;
+    }
+    .card img {
+      width: 100%;
+      height: auto;
+    }
+    .card-content {
+      padding: 20px;
+    }
+    .card-content h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #00bfff;
+    }
+    .card-content p {
+      line-height: 1.6;
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-right: 10px;
+      border: none;
+      border-radius: 25px;
+      background: #ffcc00;
+      color: #000;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #ffaa00;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://i.ibb.co/4VrBrLg/esdeath.jpg" alt="Esdeath">
+    <div class="card-content">
+      <h1>Esdeath - Akame ga Kill!</h1>
+      <p>
+        Esdeath berasal dari suku pemburu di utara dan sejak kecil hidup dengan prinsip bahwa hanya yang kuat yang bertahan. 
+        Ia bergabung dengan Kekaisaran, memperoleh Teigu <em>Demon’s Extract</em>, dan menjadi jenderal terkuat yang ditakuti karena kekejamannya. 
+        Saat melawan Night Raid, ia jatuh cinta pada Tatsumi meski tidak pernah terbalas. 
+        Pada akhirnya Esdeath kalah dari Akame, lalu membekukan dirinya sendiri dan mati dengan tetap berpegang pada prinsip serta cintanya pada Tatsumi.
+      </p>
+      <a href="#" class="btn">Kembali</a>
+      <a href="https://github.com/username/esdeath-demo" target="_blank" class="btn">Source Code</a>
+    </div>
+  </div>
+</body>
+</html>
